@@ -41,6 +41,6 @@ uv run gex refresh-raw-cache --start 2024-01-02 --end 2024-12-31 --raw-dir data/
 
 ## Safety Boundary
 
-- Only `src/data/raw_cache_builder.py` may touch ClickHouse for refresh.
+- [The raw cache builder](../../src/gamma_exposure_engine/data/raw_cache_builder.py) coordinates the ClickHouse refresh.
 - Offline analysis and notebook execution must remain independent from this
   refresh path.

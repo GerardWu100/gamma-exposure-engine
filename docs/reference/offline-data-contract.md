@@ -56,8 +56,8 @@ invalid input rather than interpreted as short positions.
 
 ## Offline Runtime Guarantee
 
-- Offline analysis command (`gex run-offline-analysis`) uses only
-  `src/data/raw_store.py` loaders.
+- The offline analysis command (`gex run-offline-analysis`) reads raw inputs
+  through the [local Parquet loaders](../../src/gamma_exposure_engine/data/raw_store.py).
 - Teaching notebook (`notebooks/gamma_exposure_pipeline_demo.ipynb`) also uses
   only `raw_store.py` loaders.
 - Offline execution never calls ClickHouse and never requires `.env`.
